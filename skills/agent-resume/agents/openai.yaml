@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Resume"
+  short_description: "Tailor resume content and render HTML/PDF with resumejson"
+  default_prompt: "Use $agent-resume to collect background details, tailor resume copy to a target JD, write a .resume.json file, and render HTML/PDF with resumejson."

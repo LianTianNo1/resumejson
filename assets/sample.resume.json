@@ -1,0 +1,130 @@
+{
+  "basics": {
+    "name": "Jordan Lee",
+    "title": "Senior Frontend Engineer",
+    "email": "jordan.lee@example.com",
+    "phone": "+1 (555) 123-4567",
+    "location": "San Francisco, CA",
+    "website": "https://jordanlee.dev",
+    "summary": "Frontend engineer focused on React, TypeScript, design systems, performance optimization, and shipping polished product experiences across web and mobile surfaces.",
+    "facts": [
+      "Open to remote roles",
+      "7 years frontend experience",
+      "US work authorization"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/jordanlee"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/jordanlee"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "University of Washington",
+      "degree": "B.S. in Computer Science",
+      "startDate": "2015",
+      "endDate": "2019",
+      "location": "Seattle, WA",
+      "highlights": [
+        "Focused on human-computer interaction and distributed systems.",
+        "Graduated with departmental honors."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Northstar Labs",
+      "role": "Senior Frontend Engineer",
+      "startDate": "2022",
+      "endDate": "Present",
+      "location": "Remote",
+      "summary": "Led frontend architecture for customer-facing workflows used by thousands of weekly active users.",
+      "highlights": [
+        "Built a design-system-based UI platform that reduced duplicate component work across three product teams.",
+        "Improved onboarding completion by 18% through a guided setup flow and tighter validation states.",
+        "Partnered with design and support to turn recurring customer pain points into a prioritized roadmap."
+      ],
+      "technologies": [
+        "TypeScript",
+        "React",
+        "Design systems",
+        "Playwright"
+      ]
+    },
+    {
+      "company": "Beacon Commerce",
+      "role": "Frontend Engineer",
+      "startDate": "2019",
+      "endDate": "2022",
+      "location": "New York, NY",
+      "summary": "Worked across web product surfaces, internal tooling, and experimentation infrastructure.",
+      "highlights": [
+        "Delivered a seller analytics dashboard that became one of the top-used product areas within the first quarter.",
+        "Introduced shared CI tooling that cut average review-to-release time by 30%.",
+        "Improved Lighthouse performance scores by optimizing bundle strategy and critical rendering paths."
+      ],
+      "technologies": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Webpack"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Studio",
+      "role": "Creator",
+      "url": "https://github.com/jordanlee/resume-studio",
+      "summary": "A template-driven resume renderer for generating print-ready application materials from structured content.",
+      "highlights": [
+        "Designed a normalized resume schema to support multiple layout templates.",
+        "Implemented snapshot-friendly rendering helpers to keep template regressions visible.",
+        "Added JSON-driven generation so agents can create a resume file first and render it deterministically."
+      ],
+      "technologies": [
+        "TypeScript",
+        "Bun",
+        "HTML",
+        "CSS",
+        "Playwright"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "items": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Accessibility",
+        "Performance"
+      ]
+    },
+    {
+      "name": "Tooling",
+      "items": [
+        "Webpack",
+        "Vite",
+        "Playwright",
+        "CI/CD",
+        "Design systems"
+      ]
+    }
+  ],
+  "customSections": [
+    {
+      "title": "Highlights",
+      "items": [
+        "Speaker at local frontend meetups on performance and component architecture.",
+        "Maintains open-source utilities for resume workflows and HTML-to-PDF rendering."
+      ]
+    }
+  ]
+}
